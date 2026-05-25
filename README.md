@@ -1,16 +1,42 @@
-# accommodationproject
+# Accommodation Management System
 
-A new Flutter project.
+A full-stack accommodation management system built using Flutter and Node.js.
 
-## Getting Started
+## Overview
 
-This project is a starting point for a Flutter application.
+This project is designed to help landlords and tenants manage accommodation services digitally.  
+The system includes tenant and landlord authentication, wallet functionality, payment handling, and communication features.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Tenant registration and login
+- Landlord registration and login
+- Wallet management system
+- Payment integration
+- Chat functionality
+- Password reset system
+- Backend API with Node.js
+- Flutter mobile frontend
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+### Frontend
+
+- Flutter
+- Dart
+
+### Backend
+
+- Node.js
+- Express.js
+
+### Database
+
+- MySQL
+
+## Project Structure
+
+```bash
+lib/                 # Flutter frontend
+backend/             # Node.js backend
+backend/routes/      # API routes
